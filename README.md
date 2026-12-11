@@ -5,6 +5,8 @@ TypeScript, Tailwind CSS and Zustand. No backend, no API routes, no
 database, no environment variables and no payments — everything runs in
 the browser with local sample data.
 
+🔗 **Live demo:** https://mini-shop-amber.vercel.app/
+
 ## What it does
 
 - Product grid with 14 sample products across 4 categories:
@@ -56,3 +58,9 @@ Vercel with the default settings (Framework: Next.js, Build Command:
   to change the catalogue.
 - The checkout button is a demo only. It clears the cart and shows a
   message; it takes no payment and places no order.
+
+---
+
+Built by [Shifat Hossain](https://github.com/Shifourt) ·
+[Portfolio](https://shifathossain.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/shifathere/)
